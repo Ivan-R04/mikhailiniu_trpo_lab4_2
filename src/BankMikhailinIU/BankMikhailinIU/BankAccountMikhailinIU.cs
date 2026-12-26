@@ -66,3 +66,4 @@ namespace BankAccountNSMikhailinIU
         }
     }
 }
+// feature-branch: исправлена ошибка '+'на '-' d строке 46 // feature-branch: исправлена ошибка '+'на '-' d строке 46
