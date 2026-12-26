@@ -1,0 +1,16 @@
+C:\Users\User\source\repos\BankMikhailinIU\BankMikhailinIU\bin\Debug\net5.0\BankMikhailinIU.exe
+C:\Users\User\source\repos\BankMikhailinIU\BankMikhailinIU\bin\Debug\net5.0\BankMikhailinIU.deps.json
+C:\Users\User\source\repos\BankMikhailinIU\BankMikhailinIU\bin\Debug\net5.0\BankMikhailinIU.runtimeconfig.json
+C:\Users\User\source\repos\BankMikhailinIU\BankMikhailinIU\bin\Debug\net5.0\BankMikhailinIU.runtimeconfig.dev.json
+C:\Users\User\source\repos\BankMikhailinIU\BankMikhailinIU\bin\Debug\net5.0\BankMikhailinIU.dll
+C:\Users\User\source\repos\BankMikhailinIU\BankMikhailinIU\bin\Debug\net5.0\ref\BankMikhailinIU.dll
+C:\Users\User\source\repos\BankMikhailinIU\BankMikhailinIU\bin\Debug\net5.0\BankMikhailinIU.pdb
+C:\Users\User\source\repos\BankMikhailinIU\BankMikhailinIU\obj\Debug\net5.0\BankMikhailinIU.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\BankMikhailinIU\BankMikhailinIU\obj\Debug\net5.0\BankMikhailinIU.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\BankMikhailinIU\BankMikhailinIU\obj\Debug\net5.0\BankMikhailinIU.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\BankMikhailinIU\BankMikhailinIU\obj\Debug\net5.0\BankMikhailinIU.AssemblyInfo.cs
+C:\Users\User\source\repos\BankMikhailinIU\BankMikhailinIU\obj\Debug\net5.0\BankMikhailinIU.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\BankMikhailinIU\BankMikhailinIU\obj\Debug\net5.0\BankMikhailinIU.dll
+C:\Users\User\source\repos\BankMikhailinIU\BankMikhailinIU\obj\Debug\net5.0\ref\BankMikhailinIU.dll
+C:\Users\User\source\repos\BankMikhailinIU\BankMikhailinIU\obj\Debug\net5.0\BankMikhailinIU.pdb
+C:\Users\User\source\repos\BankMikhailinIU\BankMikhailinIU\obj\Debug\net5.0\BankMikhailinIU.genruntimeconfig.cache
